@@ -1,2 +1,3 @@
-# amlak-updates
-Hosts Amlak ERP update packages.
+# Amlak ERP Update Packages
+
+This repository hosts update packages for Amlak ERP.
